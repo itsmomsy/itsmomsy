@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:434343&height=200&section=header&text=momsy&fontSize=45&fontColor=ffffff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:ffffff&height=200&section=header&text=momsy&fontSize=45&fontColor=000000&animation=fadeIn" />
 
 ### Developer
 
@@ -12,9 +12,8 @@
 ## About
 
 - 💻 Developer
-- 🚀 Interested in software and systems
-- 🧠 Always learning
-- ⚡ Building projects and exploring new technologies
+- 🌐 Interested in software 
+
 
 ---
 
@@ -69,6 +68,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:434343,100:000000&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,100:ffffff&height=120&section=footer" />
 
 </div>
