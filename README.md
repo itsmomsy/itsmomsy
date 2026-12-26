@@ -12,7 +12,8 @@
 ## About
 
 - 💻 Developer
-- 🌐 Interested in software 
+- 🍁 Software engineer 
+- 🔐 Security engineer
 
 
 ---
