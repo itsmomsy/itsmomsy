@@ -11,8 +11,8 @@
 
 ## About
 
-- 💻 Developer
-- 🍁 Software engineer 
+- 🍁 Developer
+
 
 
 
