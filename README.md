@@ -13,7 +13,7 @@
 
 - 💻 Developer
 - 🍁 Software engineer 
-- 🔐 Security engineer
+
 
 
 ---
